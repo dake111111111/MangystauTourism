@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MangystauTourism</string>
+    <string name="google_maps_key">ВАШ_API_КЛЮЧ_ДЛЯ_GOOGLE_КАРТ</string>
+</resources>
